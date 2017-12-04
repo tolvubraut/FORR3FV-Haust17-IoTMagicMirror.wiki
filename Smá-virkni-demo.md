@@ -15,3 +15,8 @@ Síðan að sjálfsögðu tekur hann eftir því ef að það er enginn fyrir fr
 ![](http://tsuts.tskoli.is/2t/3010943379/MagicIoTspegill/demo/mynd7.jpg)
 mun mun fleiri möguleikar sem hægt er að bæta við, er að vinna í því að að klára gera svona snjó fíling í tilefni hátíðarinnar vonast til að geta sýnt á þriðjudaginn
 ![](http://tsuts.tskoli.is/2t/3010943379/MagicIoTspegill/demo/mynd10.jpg)
+
+--- Edit --- 
+
+Jóla hvað, ef þetta setur ekki joð í jólin þá veit ég ekki hvað..........
+![](http://tsuts.tskoli.is/2t/3010943379/MagicIoTspegill/demo/mynd11.jpg)
